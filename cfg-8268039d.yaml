@@ -6,9 +6,41 @@ ipv6: true
 unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
-generated-by: cloud-host/live-config
-generated-at: 2026-12-12T16:50:57+0800
+generated-by: cloud-host/phone-verified
+generated-at: 2026-12-12T17:26:20+0800
 proxies:
+- name: 🇺🇸 美国 | USA 11
+  server: u5.iran.kz.ci
+  port: 443
+  type: vless
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  tls: true
+  alpn:
+  - http/1.1
+  servername: u5.iran.kz.ci
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /dHDYcThDj41G04x5009
+    host: u5.iran.kz.ci
+    mode: auto
+  udp: true
+- name: 🇺🇸 美国 | USA 20
+  server: u1.iran.kz.ci
+  port: 443
+  type: vless
+  uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+  tls: true
+  alpn:
+  - http/1.1
+  servername: u1.iran.kz.ci
+  client-fingerprint: android
+  network: xhttp
+  xhttp-opts:
+    path: /dHDYcThDj41G04x5009
+    host: u1.iran.kz.ci
+    mode: auto
+  udp: true
 - type: ss
   name: ❓未知丨yoyapai.com (5)
   server: 202.50.253.18
@@ -18,33 +50,32 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇮🇹 意大利 | ITA 2
-  server: 202.50.253.99
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- type: vless
+  name: 🇪🇸ES西班牙丨yoyapai.com
+  server: 196.196.148.85
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
-- name: 🇮🇹 意大利 | ITA 4
-  server: 202.50.253.27
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 | ITA
-  server: 202.50.253.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 | ITA 5
-  server: 202.50.253.54
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: true
+  servername: 5d0319t.nl7.h1clayd.click
+  sni: 5d0319t.nl7.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+- name: 🇸🇪 瑞典 | SWE
+  server: 150.241.87.52
+  port: 443
+  type: vless
+  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
+  servername: pl.galacticworld.online
+  client-fingerprint: qq
+  network: tcp
   udp: true
 - type: ss
   name: 🇮🇹IT意大利丨yoyapai.com (2)
@@ -64,24 +95,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- type: ss
-  name: 🇮🇹IT意大利丨yoyapai.com (7)
-  server: 202.50.253.36
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: ❓未知丨yoyapai.com (2)
-  server: 202.50.253.45
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
 - name: 🇮🇹 意大利 | ITA 3
   server: 202.50.253.81
   port: 19999
@@ -93,45 +106,41 @@ proxy-groups:
 - name: AUTO-FAST
   type: url-test
   proxies:
+  - 🇺🇸 美国 | USA 11
+  - 🇺🇸 美国 | USA 20
   - ❓未知丨yoyapai.com (5)
-  - 🇮🇹 意大利 | ITA 2
-  - 🇮🇹 意大利 | ITA 4
-  - 🇮🇹 意大利 | ITA
-  - 🇮🇹 意大利 | ITA 5
+  - 🇪🇸ES西班牙丨yoyapai.com
+  - 🇸🇪 瑞典 | SWE
   - 🇮🇹IT意大利丨yoyapai.com (2)
   - ❓未知丨yoyapai.com
-  - 🇮🇹IT意大利丨yoyapai.com (7)
-  - ❓未知丨yoyapai.com (2)
   - 🇮🇹 意大利 | ITA 3
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: HK-POOL
   type: url-test
   proxies:
-  - ❓未知丨yoyapai.com (2)
+  - 🇺🇸 美国 | USA 11
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: JP-POOL
   type: url-test
   proxies:
-  - ❓未知丨yoyapai.com (2)
+  - 🇺🇸 美国 | USA 11
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: US-POOL
   type: url-test
   proxies:
-  - ❓未知丨yoyapai.com (2)
+  - 🇺🇸 美国 | USA 11
+  - 🇺🇸 美国 | USA 20
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: AI-POOL
   type: url-test
   proxies:
   - ❓未知丨yoyapai.com
-  - 🇮🇹IT意大利丨yoyapai.com (7)
-  - ❓未知丨yoyapai.com (2)
   - ❓未知丨yoyapai.com (5)
   - 🇮🇹 意大利 | ITA 3
-  - 🇮🇹 意大利 | ITA 4
   - 🇮🇹IT意大利丨yoyapai.com (2)
   url: http://www.gstatic.com/generate_204
   interval: 120
@@ -153,15 +162,13 @@ proxy-groups:
 - name: 手选
   type: select
   proxies:
+  - 🇺🇸 美国 | USA 11
+  - 🇺🇸 美国 | USA 20
   - ❓未知丨yoyapai.com (5)
-  - 🇮🇹 意大利 | ITA 2
-  - 🇮🇹 意大利 | ITA 4
-  - 🇮🇹 意大利 | ITA
-  - 🇮🇹 意大利 | ITA 5
+  - 🇪🇸ES西班牙丨yoyapai.com
+  - 🇸🇪 瑞典 | SWE
   - 🇮🇹IT意大利丨yoyapai.com (2)
   - ❓未知丨yoyapai.com
-  - 🇮🇹IT意大利丨yoyapai.com (7)
-  - ❓未知丨yoyapai.com (2)
   - 🇮🇹 意大利 | ITA 3
 rules:
 - DOMAIN-SUFFIX,openai.com,AI-POOL
@@ -170,6 +177,7 @@ rules:
 - DOMAIN-SUFFIX,anthropic.com,AI-POOL
 - GEOIP,CN,DIRECT
 - MATCH,PROXY
+external-controller: 127.0.0.1:9090
 manual-groups:
 - name: 手选
   type: select
@@ -178,4 +186,3 @@ manual-groups:
 inject-groups:
   手选:
     into: PROXY
-external-controller: 127.0.0.1:9090
