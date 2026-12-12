@@ -7,7 +7,7 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: cloud-host/live-config
-generated-at: 2026-12-12T17:50:40+0800
+generated-at: 2026-12-12T17:56:30+0800
 proxies:
 - type: ss
   name: 🇯🇵JP日本丨yoyapai.com (4)
@@ -731,14 +731,20 @@ proxy-groups:
 - name: 手机验证
   type: select
   proxies:
-  - 🇺🇸 美国 | USA 11
-  - 🇺🇸 美国 | USA 20
-  - ❓未知丨yoyapai.com
-  - ❓未知丨yoyapai.com (5)
-  - 🇸🇪 瑞典 | SWE
-  - 🇮🇹 意大利 | ITA 3
-  - 🇮🇹IT意大利丨yoyapai.com (2)
+  - 🇺🇸 美国 | USA 6
+  - 🇳🇱 荷兰 | NLD 3
+  - 🇩🇪 德国 | DEU 3
+  - 🇺🇸 美国 | USA 9
+  - 🇩🇪 德国 | DEU
+  - 🇺🇸 美国 | USA 26
+  - 🇵🇱 波兰 | POL
+  - 🇳🇱 荷兰 | NLD 6
+  - 🇮🇹 意大利 | ITA
+  - 🇮🇹 意大利 | ITA 5
+  - 🇮🇹IT意大利丨yoyapai.com (7)
+  - 🇳🇱 荷兰 | NLD 7
   - 🇪🇸ES西班牙丨yoyapai.com
+  - 🇳🇱 荷兰 | NLD 4
 - name: AUTO-FAST
   type: url-test
   proxies:
