@@ -7,8 +7,24 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: cloud-host/live-config
-generated-at: 2026-12-12T16:17:15+0800
+generated-at: 2026-12-12T16:18:17+0800
 proxies:
+- type: ss
+  name: ❓未知丨yoyapai.com (5)
+  server: 202.50.253.18
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇮🇹 意大利 | ITA 2
+  server: 202.50.253.99
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇮🇹 意大利 | ITA 4
   server: 202.50.253.27
   port: 19999
@@ -39,37 +55,82 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
+- type: ss
+  name: ❓未知丨yoyapai.com
+  server: 202.50.253.63
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇮🇹IT意大利丨yoyapai.com (7)
+  server: 202.50.253.36
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: ❓未知丨yoyapai.com (2)
+  server: 202.50.253.45
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇮🇹 意大利 | ITA 3
+  server: 202.50.253.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: AUTO-FAST
   type: url-test
   proxies:
+  - ❓未知丨yoyapai.com (5)
+  - 🇮🇹 意大利 | ITA 2
   - 🇮🇹 意大利 | ITA 4
   - 🇮🇹 意大利 | ITA
   - 🇮🇹 意大利 | ITA 5
   - 🇮🇹IT意大利丨yoyapai.com (2)
+  - ❓未知丨yoyapai.com
+  - 🇮🇹IT意大利丨yoyapai.com (7)
+  - ❓未知丨yoyapai.com (2)
+  - 🇮🇹 意大利 | ITA 3
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: HK-POOL
   type: url-test
   proxies:
-  - 🇮🇹 意大利 | ITA 4
+  - ❓未知丨yoyapai.com (2)
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: JP-POOL
   type: url-test
   proxies:
-  - 🇮🇹 意大利 | ITA 4
+  - ❓未知丨yoyapai.com (2)
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: US-POOL
   type: url-test
   proxies:
-  - 🇮🇹 意大利 | ITA 4
+  - ❓未知丨yoyapai.com (2)
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: AI-POOL
   type: url-test
   proxies:
+  - ❓未知丨yoyapai.com
+  - 🇮🇹IT意大利丨yoyapai.com (7)
+  - ❓未知丨yoyapai.com (2)
+  - ❓未知丨yoyapai.com (5)
+  - 🇮🇹 意大利 | ITA 3
   - 🇮🇹 意大利 | ITA 4
   - 🇮🇹IT意大利丨yoyapai.com (2)
   url: http://www.gstatic.com/generate_204
@@ -92,10 +153,16 @@ proxy-groups:
 - name: 手选
   type: select
   proxies:
+  - ❓未知丨yoyapai.com (5)
+  - 🇮🇹 意大利 | ITA 2
   - 🇮🇹 意大利 | ITA 4
   - 🇮🇹 意大利 | ITA
   - 🇮🇹 意大利 | ITA 5
   - 🇮🇹IT意大利丨yoyapai.com (2)
+  - ❓未知丨yoyapai.com
+  - 🇮🇹IT意大利丨yoyapai.com (7)
+  - ❓未知丨yoyapai.com (2)
+  - 🇮🇹 意大利 | ITA 3
 rules:
 - DOMAIN-SUFFIX,openai.com,AI-POOL
 - DOMAIN-SUFFIX,chatgpt.com,AI-POOL
