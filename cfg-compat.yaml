@@ -1,0 +1,200 @@
+mixed-port: 7890
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇭🇰 香港 | HKG 2
+  server: f01.fzvip1.com
+  port: 27110
+  type: trojan
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  sni: www.biliimg.com
+  skip-cert-verify: true
+  udp: true
+- name: 🇭🇰 香港 | HKG 3
+  server: f01.fzvip1.com
+  port: 27100
+  type: trojan
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  sni: www.biliimg.com
+  skip-cert-verify: true
+  udp: true
+- type: ss
+  name: 🇯🇵JP日本丨yoyapai.com (4)
+  server: 47.91.15.175
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇯🇵 日本 | JPN
+  server: f01.fzvip1.com
+  port: 27160
+  type: trojan
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  sni: www.biliimg.com
+  skip-cert-verify: true
+  udp: true
+- name: 🇺🇸 美国 | USA 8
+  server: f01.fzvip1.com
+  port: 27240
+  type: trojan
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  sni: www.biliimg.com
+  skip-cert-verify: true
+  udp: true
+- name: 🇮🇹 意大利 | ITA 10
+  server: 202.50.253.99
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 | ITA 8
+  server: 202.50.253.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 | ITA 2
+  server: 202.50.253.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 | ITA 4
+  server: 202.50.253.45
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇰🇷 韩国 | KOR 3
+  server: f01.fzvip1.com
+  port: 27190
+  type: trojan
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  sni: www.biliimg.com
+  skip-cert-verify: true
+  udp: true
+- name: 🇹🇼 🇨🇳 台湾 | TWN
+  server: f01.fzvip1.com
+  port: 27150
+  type: trojan
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  sni: www.biliimg.com
+  skip-cert-verify: true
+  udp: true
+- name: 🇮🇹 意大利 | ITA 6
+  server: 202.50.253.63
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 | CAN
+  server: f01.fzvip1.com
+  port: 27300
+  type: trojan
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  sni: www.biliimg.com
+  skip-cert-verify: true
+  udp: true
+- name: 🇮🇹 意大利 | ITA
+  server: 202.50.253.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇭 菲律宾 | PHL
+  server: f01.fzvip1.com
+  port: 27305
+  type: trojan
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  sni: www.biliimg.com
+  skip-cert-verify: true
+  udp: true
+- name: 🇮🇹 意大利 | ITA 5
+  server: 202.50.253.54
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 | ITA 9
+  server: 202.50.253.90
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇾 马来西亚 | MYS
+  server: f01.fzvip1.com
+  port: 27312
+  type: trojan
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  sni: www.biliimg.com
+  skip-cert-verify: true
+  udp: true
+- name: 🇮🇩 印尼 | IDN
+  server: f01.fzvip1.com
+  port: 27315
+  type: trojan
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  sni: www.biliimg.com
+  skip-cert-verify: true
+  udp: true
+- name: 🇮🇹 意大利 | ITA 3
+  server: 202.50.253.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 | ITA 7
+  server: 202.50.253.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+proxy-groups:
+- name: 手机验证
+  type: select
+  proxies: &id001
+  - 🇭🇰 香港 | HKG 2
+  - 🇭🇰 香港 | HKG 3
+  - 🇯🇵JP日本丨yoyapai.com (4)
+  - 🇯🇵 日本 | JPN
+  - 🇺🇸 美国 | USA 8
+  - 🇮🇹 意大利 | ITA 10
+  - 🇮🇹 意大利 | ITA 8
+  - 🇮🇹 意大利 | ITA 2
+  - 🇮🇹 意大利 | ITA 4
+  - 🇰🇷 韩国 | KOR 3
+  - 🇹🇼 🇨🇳 台湾 | TWN
+  - 🇮🇹 意大利 | ITA 6
+  - 🇨🇦 加拿大 | CAN
+  - 🇮🇹 意大利 | ITA
+  - 🇵🇭 菲律宾 | PHL
+  - 🇮🇹 意大利 | ITA 5
+  - 🇮🇹 意大利 | ITA 9
+  - 🇲🇾 马来西亚 | MYS
+  - 🇮🇩 印尼 | IDN
+  - 🇮🇹 意大利 | ITA 3
+  - 🇮🇹 意大利 | ITA 7
+- name: PROXY
+  type: select
+  proxies: *id001
+- name: AUTO-FAST
+  type: url-test
+  proxies: *id001
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+rules:
+- GEOIP,CN,DIRECT
+- MATCH,PROXY
