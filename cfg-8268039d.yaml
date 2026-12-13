@@ -7,7 +7,7 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: cloud-host/live-config
-generated-at: 2026-12-13T15:23:01+0800
+generated-at: 2026-12-13T15:24:35+0800
 proxies:
 - name: 🇭🇰 香港 | HKG 2
   server: f01.fzvip1.com
@@ -548,6 +548,7 @@ proxy-groups:
 - name: 手选
   type: select
   proxies:
+  - 🇺🇸 美国 | USA 4
   - 🇭🇰 香港 | HKG 2
   - 🇭🇰 香港 | HKG 3
   - 🇭🇰 香港 | HKG
@@ -555,7 +556,6 @@ proxy-groups:
   - 🇯🇵 日本 | JPN
   - 🇺🇸 美国 | USA 8
   - 🇺🇸 美国 | USA 7
-  - 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA
   - 🇺🇸 美国 | USA 2
