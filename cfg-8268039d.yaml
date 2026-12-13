@@ -7,7 +7,7 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: cloud-host/live-config
-generated-at: 2026-12-13T15:24:35+0800
+generated-at: 2026-12-13T15:37:57+0800
 proxies:
 - name: 🇭🇰 香港 | HKG 2
   server: f01.fzvip1.com
@@ -433,18 +433,23 @@ proxy-groups:
 - name: 手机验证
   type: select
   proxies:
+  - 🇺🇸 美国 | USA 4
+  - 🇳🇱 荷兰 | NLD 3
+  - 🇩🇪 德国 | DEU 3
+  - 🇺🇸 美国 | USA 7
+  - 🇷🇺 俄罗斯 | RUS
+  - 🇩🇪 德国 | DEU 6
+  - 🇪🇪 爱沙尼亚 | EST
+  - 🇳🇬 尼日利亚 | NGA
+  - 🇳🇬 尼日利亚 | NGA 2
   - 🇺🇸 美国 | USA 2
-  - 🇳🇱 荷兰 | NLD 6
   - 🇺🇸 美国 | USA 3
   - 🇩🇪 德国 | DEU
-  - 🇩🇪 德国 | DEU 4
-  - 🇩🇪 德国 | DEU 3
-  - 🇺🇸 美国 | USA 8
-  - 🇳🇱 荷兰 | NLD 4
+  - 🇮🇹 意大利 | ITA 4
+  - 🇮🇹 意大利 | ITA
   - 🇳🇱 荷兰 | NLD 2
-  - 🇪🇸ES西班牙丨yoyapai.com
-  - 🇳🇱 荷兰 | NLD 3
-  - 🇮🇹 意大利 | ITA 2
+  - 🇳🇱 荷兰 | NLD 4
+  - 🇳🇱 荷兰 | NLD 6
 - name: AUTO-FAST
   type: url-test
   proxies:
