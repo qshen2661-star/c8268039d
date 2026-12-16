@@ -7,7 +7,7 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: cloud-host/live-config
-generated-at: 2026-12-16T15:05:38+0800
+generated-at: 2026-12-16T15:21:32+0800
 proxies:
 - name: 🇯🇵 日本 | JPN 3
   server: 163.8.44.9
