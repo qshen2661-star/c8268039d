@@ -7,7 +7,7 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: cloud-host/live-config
-generated-at: 2026-12-22T08:50:21+0800
+generated-at: 2026-12-22T08:51:09+0800
 proxies:
 - type: ss
   name: 🇯🇵JP日本丨yoyapai.com (4)
