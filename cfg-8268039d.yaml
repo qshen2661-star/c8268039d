@@ -7,7 +7,7 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: cloud-host/live-config
-generated-at: 2026-12-30T08:51:09+0800
+generated-at: 2026-12-30T08:51:46+0800
 proxies:
 - name: 🇸🇬 新加坡 | SGP
   server: 129.150.32.12
